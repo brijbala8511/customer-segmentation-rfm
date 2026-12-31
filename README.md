@@ -39,5 +39,13 @@ The analysis uses transactional data only and is specific to the Olist platform.
 R
 
 ## Files
-- `analysis.R`: analysis code
-- `RFM_Clustering_Project_Summary.pdf`: project summary slides
+- `software-1 (1).R`: analysis code
+
+## How to run
+Run the script in RStudio. Place the Olist customers, orders, order items
+and order payments files in the same folder, and check that the file names
+and date format match the code.
+
+## Known limitation
+Payment values may be counted more than once for orders with several items,
+so monetary results may be overstated.
